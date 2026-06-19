@@ -32,7 +32,6 @@
 ## 🖥️ 在线演示
 
 - **前台**: https://www.zhiman.vip
-- **后台**: https://www.zhiman.vip/admin/ (演示账号请联系作者)
 
 ---
 
@@ -112,7 +111,7 @@ define('ADMIN_PASS_HASH', '你的密码哈希');      // 密码哈希（bcrypt�
 
 ### 5. 访问后台
 
-浏览器打开 `https://你的域名/admin/`，使用配置的用户名密码登录。
+浏览器打开 `https://你的域名/admin/`，使用配置的用户名密码登录。默认admin/admin123
 
 ### 6. 开始创作
 
@@ -179,7 +178,6 @@ zhiman-blog/
 ### 文章编辑器
 ![文章编辑器](screenshots/admin-editor.png)
 
-> 请将截图放入 `screenshots/` 目录后替换上方图片路径。
 
 ---
 
