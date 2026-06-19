@@ -1,0 +1,15 @@
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php/$1 [L]
+</IfModule>
+
+# 保护数据库文件
+<FilesMatch "^data\/">
+Order allow,deny
+Deny from all
+</FilesMatch>
+
+# 禁用目录浏览
+Options -Indexes
